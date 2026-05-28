@@ -1,0 +1,32 @@
+club_id,name,league_id,city,club_value_meur
+1,Paris Saint-Germain,1,Paris,845.0
+2,Olympique de Marseille,1,Marseille,215.0
+3,Olympique Lyonnais,1,Lyon,195.0
+4,AS Monaco,1,Monaco,310.0
+5,Lille OSC,1,Lille,175.0
+6,OGC Nice,1,Nice,165.0
+7,Manchester City,2,Manchester,1280.0
+8,Arsenal,2,Londres,1150.0
+9,Liverpool,2,Liverpool,1080.0
+10,Chelsea,2,Londres,920.0
+11,Manchester United,2,Manchester,780.0
+12,Tottenham,2,Londres,870.0
+13,Real Madrid,3,Madrid,1320.0
+14,FC Barcelone,3,Barcelone,1100.0
+15,Atletico Madrid,3,Madrid,615.0
+16,Real Sociedad,3,San Sebastian,310.0
+17,Bayern Munich,4,Munich,940.0
+18,Borussia Dortmund,4,Dortmund,580.0
+19,RB Leipzig,4,Leipzig,510.0
+20,Bayer Leverkusen,4,Leverkusen,640.0
+21,Inter Milan,5,Milan,720.0
+22,Juventus,5,Turin,615.0
+23,AC Milan,5,Milan,590.0
+24,Napoli,5,Naples,550.0
+25,AS Roma,5,Rome,420.0
+26,Benfica,6,Lisbonne,380.0
+27,Porto,6,Porto,320.0
+28,Sporting CP,6,Lisbonne,295.0
+29,Ajax,7,Amsterdam,240.0
+30,PSV Eindhoven,7,Eindhoven,215.0
+31,Feyenoord,7,Rotterdam,195.0
